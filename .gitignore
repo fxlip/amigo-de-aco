@@ -1,0 +1,16 @@
+# Godot 4.x specific
+.godot/
+*.tmp
+*.translation
+bin/
+build/
+android/
+ios/
+*.pck
+*.exe
+*.zip
+*.code-workspace
+
+# OS specific
+.DS_Store
+Thumbs.db
