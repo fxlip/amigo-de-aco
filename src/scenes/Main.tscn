@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://7p81tnt67bl8"]
+
+[ext_resource type="Script" path="res://src/scripts/CombatScene.gd" id="1_combat"]
+
+[node name="CombatScene" type="Node2D"]
+script = ExtResource("1_combat")

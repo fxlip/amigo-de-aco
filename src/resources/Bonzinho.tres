@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="RobotData" format=3 uid="uid://b2nskgu5nlagt"]
+
+[ext_resource type="Script" uid="uid://ei4j6twtopjh" path="res://src/scripts/RobotData.gd" id="1_i5crg"]
+
+[resource]
+script = ExtResource("1_i5crg")
+metadata/_custom_type_script = "uid://ei4j6twtopjh"
+robot_name = "Bonzinho"
+health = 100
+attack_power = 16
+energy_cost = 10

@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="RobotData" format=3 uid="uid://dvcmi8mvye5ya"]
+
+[ext_resource type="Script" uid="uid://ei4j6twtopjh" path="res://src/scripts/RobotData.gd" id="1_lbk57"]
+
+[resource]
+script = ExtResource("1_lbk57")
+metadata/_custom_type_script = "uid://ei4j6twtopjh"
+robot_name = "Malzão"
+health = 80
+attack_power = 11
+energy_cost = 8
